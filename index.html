@@ -14,29 +14,30 @@
     print-color-adjust: exact !important;
   }
   body {
-    margin: 0;
-    padding: 0;
+    margin: 0 auto;
+    max-width: 1380px;
+    padding: 14px 18px 28px;
     font-family: "Segoe UI", "Tahoma", "Arial", sans-serif;
     color: #1A2433;
-    background: #FFFFFF;
-    font-size: 10px;
-    line-height: 1.3;
+    background: #F4F7FB;
+    font-size: 13.5px;
+    line-height: 1.48;
   }
   .banner {
     background: #1B365D;
     color: #FFFFFF;
-    border-radius: 8px;
-    padding: 11px 18px;
-    margin-bottom: 8px;
+    border-radius: 10px;
+    padding: 18px 24px;
+    margin-bottom: 12px;
   }
   .banner h1 {
-    margin: 0 0 2px 0;
-    font-size: 18px;
+    margin: 0 0 4px 0;
+    font-size: 24px;
     font-weight: 700;
   }
   .banner p {
     margin: 0;
-    font-size: 10.4px;
+    font-size: 13px;
     color: #DCE6F2;
   }
   .legend {
@@ -44,13 +45,13 @@
     flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
-    gap: 8px;
-    background: #F6F8FB;
+    gap: 10px;
+    background: #FFFFFF;
     border: 1px solid #D5DEE9;
-    border-radius: 6px;
-    padding: 6px 12px;
-    margin-bottom: 8px;
-    font-size: 9.8px;
+    border-radius: 8px;
+    padding: 9px 15px;
+    margin-bottom: 12px;
+    font-size: 12.5px;
   }
   .legend-items {
     display: flex;
@@ -100,9 +101,9 @@
     background: #1B365D;
     color: #FFFFFF;
     border-radius: 18px;
-    padding: 4px 13px;
+    padding: 6px 15px;
     font-family: inherit;
-    font-size: 9.8px;
+    font-size: 12px;
     font-weight: 700;
     cursor: pointer;
     transition: all 0.15s ease;
@@ -113,9 +114,9 @@
     background: #FFFFFF;
     color: #1B365D;
     border-radius: 18px;
-    padding: 4px 11px;
+    padding: 6px 14px;
     font-family: inherit;
-    font-size: 9.5px;
+    font-size: 12px;
     font-weight: 700;
     cursor: pointer;
     transition: all 0.15s ease;
@@ -125,14 +126,14 @@
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 5px;
+    gap: 6px;
   }
   .exp-btn {
     border: 1px solid transparent;
     border-radius: 16px;
-    padding: 4px 11px;
+    padding: 6px 13px;
     font-family: inherit;
-    font-size: 9.5px;
+    font-size: 11.8px;
     font-weight: 700;
     cursor: pointer;
     color: #FFFFFF;
@@ -153,7 +154,7 @@
   html[dir="ltr"] .footnote.ecb { border-right: 1px solid #E8C9CE; border-left: 4px solid #8B1E2D; }
   html[dir="ltr"] .legend-links a { margin-right: 0; margin-left: 9px; }
   .filter-label {
-    font-size: 10px;
+    font-size: 12.5px;
     font-weight: 700;
     color: #475569;
     margin-left: 4px;
@@ -163,9 +164,9 @@
     background: #FFFFFF;
     color: #1B365D;
     border-radius: 18px;
-    padding: 4px 12px;
+    padding: 6px 14px;
     font-family: inherit;
-    font-size: 9.8px;
+    font-size: 12px;
     font-weight: 700;
     cursor: pointer;
     transition: all 0.15s ease;
@@ -182,6 +183,17 @@
   .filter-btn[data-bank="ecb"] { color: #8B1E2D; border-color: #CFA0A6; }
   .filter-btn.active[data-bank="ecb"] { background: #8B1E2D; color: #FFFFFF; border-color: #8B1E2D; }
   @media print {
+    body { max-width: none; padding: 0; margin: 0; background: #FFFFFF; font-size: 9.8px; line-height: 1.28; }
+    .banner { padding: 10px 16px; margin-bottom: 6px; border-radius: 7px; }
+    .banner h1 { font-size: 17px; }
+    .banner p { font-size: 10px; }
+    .legend { padding: 5px 10px; margin-bottom: 6px; font-size: 9.4px; }
+    thead th { font-size: 9.8px; padding: 5.5px 6px; }
+    tbody td { font-size: 9.3px; padding: 4px 6px; }
+    .badge { font-size: 8.3px; padding: 1.5px 6px; }
+    .exp-val { font-size: 9.4px; }
+    .exp-sub, .exp-src { font-size: 7.9px; }
+    .footnote { font-size: 8.5px; padding: 5px 9px; line-height: 1.35; }
     .filter-bar, .live-bar { display: none !important; }
   }
   .live-bar {
@@ -189,25 +201,25 @@
     flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
-    gap: 8px;
+    gap: 10px;
     background: #FFFFFF;
     border: 1px solid #CBD5E1;
-    border-radius: 7px;
-    padding: 6px 12px;
-    margin-bottom: 8px;
-    font-size: 9.5px;
+    border-radius: 8px;
+    padding: 8px 14px;
+    margin-bottom: 10px;
+    font-size: 12px;
   }
   .live-chips {
     display: flex;
     flex-wrap: wrap;
-    gap: 6px;
+    gap: 8px;
     align-items: center;
   }
   .live-chip {
-    padding: 2px 9px;
-    border-radius: 12px;
+    padding: 3px 11px;
+    border-radius: 14px;
     font-weight: 700;
-    font-size: 9.2px;
+    font-size: 11.8px;
     border: 1px solid transparent;
   }
   .live-chip.cbe { background: #FBF4EE; color: #7C4A26; border-color: #DFC3AD; }
@@ -216,18 +228,19 @@
   .live-meta {
     display: inline-flex;
     align-items: center;
-    gap: 8px;
+    gap: 10px;
     color: #475569;
     font-weight: 600;
+    font-size: 12px;
   }
   .refresh-btn {
     border: 1px solid #CBD5E1;
     background: #F8FAFC;
     color: #1B365D;
-    border-radius: 12px;
-    padding: 2px 9px;
+    border-radius: 14px;
+    padding: 4px 12px;
     font-family: inherit;
-    font-size: 9px;
+    font-size: 11.5px;
     font-weight: 700;
     cursor: pointer;
   }
@@ -242,8 +255,8 @@
     background: #1B365D;
     color: #FFFFFF;
     font-weight: 700;
-    font-size: 10px;
-    padding: 6px 6px;
+    font-size: 13.5px;
+    padding: 11px 12px;
     border: 1px solid #1B365D;
     text-align: right;
   }
@@ -252,10 +265,10 @@
     text-align: center;
   }
   tbody td {
-    padding: 4.3px 6px;
+    padding: 10px 12px;
     border: 1px solid #D6DEE8;
     vertical-align: middle;
-    font-size: 9.6px;
+    font-size: 13px;
     color: #1A2433;
   }
   tr.row-cbe td { background: #FBF4EE; }
@@ -271,9 +284,9 @@
   }
   .badge {
     display: inline-block;
-    padding: 1.5px 7px;
-    border-radius: 10px;
-    font-size: 8.6px;
+    padding: 4px 11px;
+    border-radius: 14px;
+    font-size: 11.5px;
     font-weight: 700;
     color: #FFFFFF;
     white-space: nowrap;
@@ -288,47 +301,49 @@
   }
   .exp-val {
     font-weight: 700;
-    font-size: 9.6px;
+    font-size: 13.2px;
     display: block;
-    line-height: 1.2;
+    line-height: 1.3;
   }
   tr.row-cbe .exp-val { color: #5C3418; }
   tr.row-fed .exp-val { color: #145032; }
   tr.row-ecb .exp-val { color: #6B1420; }
   .exp-val.est { font-weight: 600; opacity: 0.92; }
   .exp-sub {
-    font-size: 8px;
+    font-size: 11px;
     color: #475569;
     display: block;
-    line-height: 1.2;
+    line-height: 1.3;
+    margin-top: 1px;
   }
   .exp-src {
     display: inline-block;
-    font-size: 8px;
+    font-size: 11px;
     color: #1F5AA6;
     text-decoration: underline;
     font-weight: 600;
+    margin-top: 2px;
   }
   .dash { color: #64748B; }
   .notes { color: #2D3748; }
   .col-num { width: 4%; }
-  .col-bank { width: 15%; }
-  .col-date { width: 17%; }
+  .col-bank { width: 13.5%; }
+  .col-date { width: 15.5%; }
   .col-exp { width: 18%; }
-  .col-act { width: 8.5%; }
-  .col-notes { width: 37.5%; }
+  .col-act { width: 8%; }
+  .col-notes { width: 41%; }
   .footnotes {
-    margin-top: 8px;
+    margin-top: 12px;
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    gap: 8px;
   }
   .footnote {
-    padding: 5.5px 10px;
-    border-radius: 4px;
-    font-size: 8.7px;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 12.2px;
     color: #2D3748;
-    line-height: 1.38;
+    line-height: 1.5;
   }
   .footnote.cbe {
     background: #FBF4EE;
@@ -827,6 +842,9 @@
         document.querySelector(".footnote." + b).innerHTML = t.footnotes[b];
       });
       updateSortButtonLabel();
+      document.getElementById("live-label").textContent = lang === "ar" ? "الأسعار الحالية:" : "Current rates:";
+      document.getElementById("refresh-btn").textContent = lang === "ar" ? "تحديث البيانات" : "Refresh data";
+      renderLiveUpdated();
       filterBank(currentBank);
     }
 
@@ -852,6 +870,9 @@
       });
       rows.forEach(r => tbody.appendChild(r));
       updateSortButtonLabel();
+      document.getElementById("live-label").textContent = lang === "ar" ? "الأسعار الحالية:" : "Current rates:";
+      document.getElementById("refresh-btn").textContent = lang === "ar" ? "تحديث البيانات" : "Refresh data";
+      renderLiveUpdated();
       filterBank(currentBank);
     }
 
@@ -1017,6 +1038,29 @@ ${footRows}
       downloadBlob(html, "application/vnd.ms-excel;charset=utf-8", fn);
     }
 
+    let lastUpdatedIso = "2026-12-31T10:45:00Z";
+
+    function renderLiveUpdated() {
+      const updatedEl = document.getElementById("live-updated");
+      if (!lastUpdatedIso) {
+        updatedEl.textContent = currentLang === "ar" ? "آخر تحديث تلقائي: —" : "Last auto-update: —";
+        return;
+      }
+      const d = new Date(lastUpdatedIso);
+      const formatted = new Intl.DateTimeFormat(currentLang === "ar" ? "ar-EG" : "en-GB", {
+        timeZone: "Africa/Cairo",
+        year: "numeric",
+        month: "short",
+        day: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: true
+      }).format(d);
+      updatedEl.textContent = currentLang === "ar"
+        ? `آخر تحديث تلقائي: ${formatted} (توقيت القاهرة)`
+        : `Last auto-update: ${formatted} (Cairo)`;
+    }
+
     async function loadLiveRates(manual = false) {
       const updatedEl = document.getElementById("live-updated");
       try {
@@ -1033,8 +1077,8 @@ ${footRows}
         if (r.ecb && r.ecb.deposit_facility && r.ecb.main_refinancing) {
           document.getElementById("live-ecb").textContent = `ECB: ${r.ecb.deposit_facility} / ${r.ecb.main_refinancing}`;
         }
-        const ts = (data.last_updated_utc || "").slice(0, 16).replace("T", " ");
-        updatedEl.textContent = (currentLang === "ar" ? "آخر تحديث تلقائي: " : "Last auto-update: ") + (ts || "—") + " UTC";
+        lastUpdatedIso = data.last_updated_utc || "";
+        renderLiveUpdated();
       } catch (e) {
         if (manual) {
           updatedEl.textContent = currentLang === "ar"
