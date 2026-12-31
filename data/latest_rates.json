@@ -1,0 +1,18 @@
+{
+  "last_updated_utc": "2026-12-31T10:45:00Z",
+  "source_note": "Baseline verified snapshot (Dec 31, 2026). Auto-updated weekly via GitHub Actions.",
+  "current_rates": {
+    "cbe": { "deposit": "20.00%", "lending": "21.00%", "source": "Trading Economics", "url": "https://tradingeconomics.com/egypt/interest-rate", "status": "baseline" },
+    "fed": { "target_range": "4.00%–4.25%", "upper": "4.25%", "lower": "4.00%", "source": "FRED / Federal Reserve", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm", "status": "baseline" },
+    "ecb": { "deposit_facility": "2.75%", "main_refinancing": "2.90%", "source": "ECB Data Portal", "url": "https://data.ecb.europa.eu/", "status": "baseline" }
+  },
+  "checks": {
+    "tradingeconomics_eg": "baseline",
+    "tradingeconomics_us": "baseline",
+    "tradingeconomics_ea": "baseline",
+    "fred_fed": "baseline",
+    "ecb_api": "baseline",
+    "cme_fedwatch": "manual_check_required",
+    "fitch_bmi": "manual_check_required"
+  }
+}
