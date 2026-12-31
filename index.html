@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>جدول اجتماعات لجان السياسة النقدية — 2027</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 7.5mm 8mm;
+  }
+  * {
+    box-sizing: border-box;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", "Tahoma", "Arial", sans-serif;
+    color: #1A2433;
+    background: #FFFFFF;
+    font-size: 10px;
+    line-height: 1.3;
+  }
+  .banner {
+    background: #1B365D;
+    color: #FFFFFF;
+    border-radius: 8px;
+    padding: 11px 18px;
+    margin-bottom: 8px;
+  }
+  .banner h1 {
+    margin: 0 0 2px 0;
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .banner p {
+    margin: 0;
+    font-size: 10.4px;
+    color: #DCE6F2;
+  }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    background: #F6F8FB;
+    border: 1px solid #D5DEE9;
+    border-radius: 6px;
+    padding: 6px 12px;
+    margin-bottom: 8px;
+    font-size: 9.8px;
+  }
+  .legend-items {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 700;
+  }
+  .swatch {
+    width: 11px;
+    height: 11px;
+    border-radius: 3px;
+    display: inline-block;
+  }
+  .swatch.cbe { background: #7C4A26; }
+  .swatch.fed { background: #1E6B45; }
+  .swatch.ecb { background: #8B1E2D; }
+  .legend-links a {
+    color: #1F5AA6;
+    text-decoration: underline;
+    font-weight: 600;
+    margin-right: 9px;
+    direction: ltr;
+    unicode-bidi: embed;
+  }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .lang-btn {
+    border: 1.5px solid #1B365D;
+    background: #1B365D;
+    color: #FFFFFF;
+    border-radius: 18px;
+    padding: 4px 13px;
+    font-family: inherit;
+    font-size: 9.8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .lang-btn:hover { background: #2A4D7F; }
+  .sort-btn {
+    border: 1.5px solid #64748B;
+    background: #FFFFFF;
+    color: #1B365D;
+    border-radius: 18px;
+    padding: 4px 11px;
+    font-family: inherit;
+    font-size: 9.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .sort-btn:hover { background: #F1F5F9; border-color: #1B365D; }
+  .export-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+  }
+  .exp-btn {
+    border: 1px solid transparent;
+    border-radius: 16px;
+    padding: 4px 11px;
+    font-family: inherit;
+    font-size: 9.5px;
+    font-weight: 700;
+    cursor: pointer;
+    color: #FFFFFF;
+    transition: opacity 0.15s ease;
+  }
+  .exp-btn:hover { opacity: 0.88; }
+  .exp-btn.pdf { background: #C0392B; }
+  .exp-btn.html { background: #2D74CE; }
+  .exp-btn.excel { background: #1D6F42; }
+  .exp-btn.word { background: #2B579A; }
+  html[dir="ltr"] thead th { text-align: left; }
+  html[dir="ltr"] thead th.center { text-align: center; }
+  html[dir="ltr"] tr.row-cbe td.first-cell { border-right: 1px solid #D6DEE8; border-left: 4px solid #7C4A26; }
+  html[dir="ltr"] tr.row-fed td.first-cell { border-right: 1px solid #D6DEE8; border-left: 4px solid #1E6B45; }
+  html[dir="ltr"] tr.row-ecb td.first-cell { border-right: 1px solid #D6DEE8; border-left: 4px solid #8B1E2D; }
+  html[dir="ltr"] .footnote.cbe { border-right: 1px solid #EAD7C8; border-left: 4px solid #7C4A26; }
+  html[dir="ltr"] .footnote.fed { border-right: 1px solid #CBE3D5; border-left: 4px solid #1E6B45; }
+  html[dir="ltr"] .footnote.ecb { border-right: 1px solid #E8C9CE; border-left: 4px solid #8B1E2D; }
+  html[dir="ltr"] .legend-links a { margin-right: 0; margin-left: 9px; }
+  .filter-label {
+    font-size: 10px;
+    font-weight: 700;
+    color: #475569;
+    margin-left: 4px;
+  }
+  .filter-btn {
+    border: 1.5px solid #CBD5E1;
+    background: #FFFFFF;
+    color: #1B365D;
+    border-radius: 18px;
+    padding: 4px 12px;
+    font-family: inherit;
+    font-size: 9.8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .filter-btn:hover { background: #F1F5F9; }
+  .filter-btn.active[data-bank="all"] { background: #1B365D; color: #FFFFFF; border-color: #1B365D; }
+  .filter-btn[data-bank="cbe"] { color: #7C4A26; border-color: #C9A990; }
+  .filter-btn.active[data-bank="cbe"] { background: #7C4A26; color: #FFFFFF; border-color: #7C4A26; }
+  .filter-btn[data-bank="fed"] { color: #1E6B45; border-color: #8FC0A6; }
+  .filter-btn.active[data-bank="fed"] { background: #1E6B45; color: #FFFFFF; border-color: #1E6B45; }
+  .filter-btn[data-bank="ecb"] { color: #8B1E2D; border-color: #CFA0A6; }
+  .filter-btn.active[data-bank="ecb"] { background: #8B1E2D; color: #FFFFFF; border-color: #8B1E2D; }
+  @media print {
+    .filter-bar, .live-bar { display: none !important; }
+  }
+  .live-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 7px;
+    padding: 6px 12px;
+    margin-bottom: 8px;
+    font-size: 9.5px;
+  }
+  .live-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+  .live-chip {
+    padding: 2px 9px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 9.2px;
+    border: 1px solid transparent;
+  }
+  .live-chip.cbe { background: #FBF4EE; color: #7C4A26; border-color: #DFC3AD; }
+  .live-chip.fed { background: #EFF7F2; color: #1E6B45; border-color: #B4D6C3; }
+  .live-chip.ecb { background: #FAF0F1; color: #8B1E2D; border-color: #E2B8BF; }
+  .live-meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #475569;
+    font-weight: 600;
+  }
+  .refresh-btn {
+    border: 1px solid #CBD5E1;
+    background: #F8FAFC;
+    color: #1B365D;
+    border-radius: 12px;
+    padding: 2px 9px;
+    font-family: inherit;
+    font-size: 9px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .refresh-btn:hover { background: #E2E8F0; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    border: 1px solid #CFD8E3;
+  }
+  thead th {
+    background: #1B365D;
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 10px;
+    padding: 6px 6px;
+    border: 1px solid #1B365D;
+    text-align: right;
+  }
+  thead th.center,
+  tbody td.center {
+    text-align: center;
+  }
+  tbody td {
+    padding: 4.3px 6px;
+    border: 1px solid #D6DEE8;
+    vertical-align: middle;
+    font-size: 9.6px;
+    color: #1A2433;
+  }
+  tr.row-cbe td { background: #FBF4EE; }
+  tr.row-cbe td.first-cell { border-right: 4px solid #7C4A26; }
+  tr.row-fed td { background: #EFF7F2; }
+  tr.row-fed td.first-cell { border-right: 4px solid #1E6B45; }
+  tr.row-ecb td { background: #FAF0F1; }
+  tr.row-ecb td.first-cell { border-right: 4px solid #8B1E2D; }
+  .num {
+    font-weight: 700;
+    text-align: center;
+    color: #1B365D;
+  }
+  .badge {
+    display: inline-block;
+    padding: 1.5px 7px;
+    border-radius: 10px;
+    font-size: 8.6px;
+    font-weight: 700;
+    color: #FFFFFF;
+    white-space: nowrap;
+  }
+  .badge.cbe { background: #7C4A26; }
+  .badge.fed { background: #1E6B45; }
+  .badge.ecb { background: #8B1E2D; }
+  .date {
+    font-weight: 700;
+    white-space: nowrap;
+    color: #182230;
+  }
+  .exp-val {
+    font-weight: 700;
+    font-size: 9.6px;
+    display: block;
+    line-height: 1.2;
+  }
+  tr.row-cbe .exp-val { color: #5C3418; }
+  tr.row-fed .exp-val { color: #145032; }
+  tr.row-ecb .exp-val { color: #6B1420; }
+  .exp-val.est { font-weight: 600; opacity: 0.92; }
+  .exp-sub {
+    font-size: 8px;
+    color: #475569;
+    display: block;
+    line-height: 1.2;
+  }
+  .exp-src {
+    display: inline-block;
+    font-size: 8px;
+    color: #1F5AA6;
+    text-decoration: underline;
+    font-weight: 600;
+  }
+  .dash { color: #64748B; }
+  .notes { color: #2D3748; }
+  .col-num { width: 4%; }
+  .col-bank { width: 15%; }
+  .col-date { width: 17%; }
+  .col-exp { width: 18%; }
+  .col-act { width: 8.5%; }
+  .col-notes { width: 37.5%; }
+  .footnotes {
+    margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .footnote {
+    padding: 5.5px 10px;
+    border-radius: 4px;
+    font-size: 8.7px;
+    color: #2D3748;
+    line-height: 1.38;
+  }
+  .footnote.cbe {
+    background: #FBF4EE;
+    border-right: 4px solid #7C4A26;
+    border-top: 1px solid #EAD7C8;
+    border-bottom: 1px solid #EAD7C8;
+    border-left: 1px solid #EAD7C8;
+  }
+  .footnote.fed {
+    background: #EFF7F2;
+    border-right: 4px solid #1E6B45;
+    border-top: 1px solid #CBE3D5;
+    border-bottom: 1px solid #CBE3D5;
+    border-left: 1px solid #CBE3D5;
+  }
+  .footnote.ecb {
+    background: #FAF0F1;
+    border-right: 4px solid #8B1E2D;
+    border-top: 1px solid #E8C9CE;
+    border-bottom: 1px solid #E8C9CE;
+    border-left: 1px solid #E8C9CE;
+  }
+  .footnote strong { color: #1A2433; }
+  .footnote a { color: #1F5AA6; text-decoration: underline; font-weight: 600; }
+</style>
+</head>
+<body>
+
+  <div class="banner">
+    <h1>جدول اجتماعات لجان السياسة النقدية</h1>
+    <p id="banner-sub">اجتماعات 2027 مرتّبة زمنياً: البنك المركزي المصري، الفيدرالي الأمريكي، والبنك المركزي الأوروبي (24 اجتماعاً)</p>
+  </div>
+
+  <div class="live-bar" id="live-bar">
+    <div class="live-chips">
+      <strong id="live-label" style="color:#1B365D;">الأسعار الحالية:</strong>
+      <span class="live-chip cbe" id="live-cbe">CBE: 20.00%</span>
+      <span class="live-chip fed" id="live-fed">Fed: 4.00%–4.25%</span>
+      <span class="live-chip ecb" id="live-ecb">ECB: 2.75% / 2.90%</span>
+    </div>
+    <div class="live-meta">
+      <span id="live-updated">آخر تحديث: 2026-12-31</span>
+      <button type="button" class="refresh-btn" id="refresh-btn" onclick="loadLiveRates(true)">تحديث البيانات</button>
+    </div>
+  </div>
+
+  <div class="filter-bar">
+    <div class="filter-group">
+      <span class="filter-label" id="filter-label">عرض حسب البنك:</span>
+      <button type="button" class="filter-btn active" data-bank="all" onclick="filterBank('all')">الكل (24)</button>
+      <button type="button" class="filter-btn" data-bank="cbe" onclick="filterBank('cbe')">المركزي المصري (8)</button>
+      <button type="button" class="filter-btn" data-bank="fed" onclick="filterBank('fed')">الفيدرالي الأمريكي (8)</button>
+      <button type="button" class="filter-btn" data-bank="ecb" onclick="filterBank('ecb')">المركزي الأوروبي (8)</button>
+      <button type="button" class="sort-btn" id="sort-toggle" onclick="toggleSort()">↕ الترتيب: التاريخ</button>
+    </div>
+    <div class="export-group">
+      <button type="button" class="exp-btn pdf" onclick="window.print()">PDF</button>
+      <button type="button" class="exp-btn html" onclick="exportSnapshotHTML()">HTML</button>
+      <button type="button" class="exp-btn excel" onclick="exportCombinedExcel()">Excel</button>
+      <button type="button" class="exp-btn word" onclick="exportCombinedWord()">Word</button>
+      <button type="button" class="lang-btn" id="lang-toggle" onclick="toggleLang()">EN | English</button>
+    </div>
+  </div>
+
+  <div class="legend">
+    <div class="legend-items">
+      <span class="legend-item" style="color:#7C4A26;"><span class="swatch cbe"></span>المركزي المصري (8)</span>
+      <span class="legend-item" style="color:#1E6B45;"><span class="swatch fed"></span>الفيدرالي الأمريكي (8)</span>
+      <span class="legend-item" style="color:#8B1E2D;"><span class="swatch ecb"></span>المركزي الأوروبي (8)</span>
+    </div>
+    <div class="legend-links">
+      <strong style="color:#475569;">المصادر الرسمية:</strong>
+      <a href="https://www.cbe.org.eg/ar/monetary-policy/mpc-meetings-schedule" target="_blank" rel="noopener noreferrer">CBE</a>
+      <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener noreferrer">FOMC</a>
+      <a href="https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB</a>
+    </div>
+  </div>
+
+  <table>
+    <colgroup>
+      <col class="col-num">
+      <col class="col-bank">
+      <col class="col-date">
+      <col class="col-exp">
+      <col class="col-act">
+      <col class="col-notes">
+    </colgroup>
+    <thead>
+      <tr>
+        <th class="center">#</th>
+        <th class="center">الجهة</th>
+        <th>التاريخ</th>
+        <th class="center">المتوقع</th>
+        <th class="center">الفعلي</th>
+        <th>الملاحظات</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="row-fed">
+        <td class="num first-cell">1</td>
+        <td class="center"><span class="badge fed">الفيدرالي الأمريكي</span></td>
+        <td class="date">26 – 27 يناير 2027</td>
+        <td class="center">
+          <span class="exp-val"><bdi>4.25%–4.50%</bdi></span>
+          <span class="exp-sub">+25 نقطة أساس (~85%)</span>
+          <a class="exp-src" href="https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html" target="_blank" rel="noopener noreferrer">CME FedWatch</a>
+        </td>
+        <td class="center"></td>
+        <td class="notes">قرار فائدة (أول اجتماع في العام — بدون توقعات اقتصادية <bdi>[SEP]</bdi>).</td>
+      </tr>
+      <tr class="row-cbe">
+        <td class="num first-cell">2</td>
+        <td class="center"><span class="badge cbe">المركزي المصري</span></td>
+        <td class="date">28 يناير 2027</td>
+        <td class="center">
+          <span class="exp-val">20.00%</span>
+          <span class="exp-sub">تثبيت متوقع (الإيداع)</span>
+          <a class="exp-src" href="https://tradingeconomics.com/egypt/interest-rate" target="_blank" rel="noopener noreferrer">Trading Economics</a>
+        </td>
+        <td class="center"></td>
+        <td class="notes">حال إعلان 28 يناير عطلة رسمية (عيد الشرطة/25 يناير) يُعقد الأربعاء 27 يناير.</td>
+      </tr>
+      <tr class="row-ecb">
+        <td class="num first-cell">3</td>
+        <td class="center"><span class="badge ecb">المركزي الأوروبي</span></td>
+        <td class="date">3 – 4 فبراير 2027</td>
+        <td class="center dash">—</td>
+        <td class="center"></td>
+        <td class="notes">قرار فائدة ومؤتمر صحفي (بدون توقعات اقتصادية فصلية).</td>
+      </tr>
+      <tr class="row-fed">
+        <td class="num first-cell">4</td>
+        <td class="center"><span class="badge fed">الفيدرالي الأمريكي</span></td>
+        <td class="date">16 – 17 مارس 2027</td>
+        <td class="center">
+          <span class="exp-val est">~4.50%</span>
+          <span class="exp-sub">تقدير Q1 (سقف النطاق)</span>
+          <a class="exp-src" href="https://tradingeconomics.com/united-states/interest-rate" target="_blank" rel="noopener noreferrer">Trading Economics</a>
+        </td>
+        <td class="center"></td>
+        <td class="notes">يتضمن توقعات الفائدة والنمو (SEP).</td>
+      </tr>
+      <tr class="row-ecb">
+        <td class="num first-cell">5</td>
+        <td class="center"><span class="badge ecb">المركزي الأوروبي</span></td>
+        <td class="date">17 – 18 مارس 2027</td>
+        <td class="center">
+          <span class="exp-val est">~3.15%</span>
+          <span class="exp-sub">تقدير Q1 (إعادة التمويل الرئيسي)</span>
+          <a class="exp-src" href="https://tradingeconomics.com/euro-area/interest-rate" target="_blank" rel="noopener noreferrer">Trading Economics</a>
+        </td>
+        <td class="center"></td>
+        <td class="notes">يتضمن التوقعات الاقتصادية الفصلية (Staff Projections).</td>
+      </tr>
+      <tr class="row-cbe">
+        <td class="num first-cell">6</td>
+        <td class="center"><span class="badge cbe">المركزي المصري</span></td>
+        <td class="date">25 مارس 2027</td>
+        <td class="center">
+          <span class="exp-val est">~19.00%</span>
+          <span class="exp-sub">تقدير Q1 (إيداع)</span>
+          <a class="exp-src" href="https://tradingeconomics.com/egypt/interest-rate" target="_blank" rel="noopener noreferrer">Trading Economics</a>
+        </td>
+        <td class="center"></td>
+        <td class="dash">—</td>
+      </tr>
+      <tr class="row-cbe">
+        <td class="num first-cell">7</td>
+        <td class="center"><span class="badge cbe">المركزي المصري</span></td>
+        <td class="date">22 أبريل 2027</td>
+        <td class="center dash">—</td>
+        <td class="center"></td>
+        <td class="dash">—</td>
+      </tr>
+      <tr class="row-fed">
+        <td class="num first-cell">8</td>
+        <td class="center"><span class="badge fed">الفيدرالي الأمريكي</span></td>
+        <td class="date">27 – 28 أبريل 2027</td>
+        <td class="center dash">—</td>
+        <td class="center"></td>
+        <td class="notes">قرار فائدة — بدون توقعات اقتصادية (SEP).</td>
+      </tr>
+      <tr class="row-ecb">
+        <td class="num first-cell">9</td>
+        <td class="center"><span class="badge ecb">المركزي الأوروبي</span></td>
+        <td class="date">28 – 29 أبريل 2027</td>
+        <td class="center dash">—</td>
+        <td class="center"></td>
+        <td class="notes">قرار فائدة ومؤتمر صحفي (بدون توقعات اقتصادية فصلية).</td>
+      </tr>
+      <tr class="row-cbe">
+        <td class="num first-cell">10</td>
+        <td class="center"><span class="badge cbe">المركزي المصري</span></td>
+        <td class="date">3 يونيو 2027</td>
+        <td class="center">
+          <span class="exp-val est">~18.75%</span>
+          <span class="exp-sub">تقدير Q2 (إيداع)</span>
+          <a class="exp-src" href="https://tradingeconomics.com/egypt/interest-rate" target="_blank" rel="noopener noreferrer">Trading Economics</a>
+        </td>
+        <td class="center"></td>
+        <td class="dash">—</td>
+      </tr>
+      <tr class="row-fed">
+        <td class="num first-cell">11</td>
+        <td class="center"><span class="badge fed">الفيدرالي الأمريكي</span></td>
+        <td class="date">8 – 9 يونيو 2027</td>
+        <td class="center">
+          <span class="exp-val est">~4.75%</span>
+          <span class="exp-sub">تقدير Q2 (سقف النطاق)</span>
+          <a class="exp-src" href="https://tradingeconomics.com/united-states/interest-rate" target="_blank" rel="noopener noreferrer">Trading Economics</a>
+        </td>
+        <td class="center"></td>
+        <td class="notes">يتضمن توقعات الفائدة والنمو (SEP).</td>
+      </tr>
+      <tr class="row-ecb">
+        <td class="num first-cell">12</td>
+        <td class="center"><span class="badge ecb">المركزي الأوروبي</span></td>
+        <td class="date">9 – 10 يونيو 2027</td>
+        <td class="center">
+          <span class="exp-val est">~3.15%</span>
+          <span class="exp-sub">تقدير Q2 (إعادة التمويل الرئيسي)</span>
+          <a class="exp-src" href="https://tradingeconomics.com/euro-area/interest-rate" target="_blank" rel="noopener noreferrer">Trading Economics</a>
+        </td>
+        <td class="center"></td>
+        <td class="notes">يتضمن التوقعات الاقتصادية الفصلية (Staff Projections).</td>
+      </tr>
+      <tr class="row-ecb">
+        <td class="num first-cell">13</td>
+        <td class="center"><span class="badge ecb">المركزي الأوروبي</span></td>
+        <td class="date">21 – 22 يوليو 2027</td>
+        <td class="center dash">—</td>
+        <td class="center"></td>
+        <td class="notes">قرار فائدة ومؤتمر صحفي (بدون توقعات اقتصادية فصلية).</td>
+      </tr>
+      <tr class="row-fed">
+        <td class="num first-cell">14</td>
+        <td class="center"><span class="badge fed">الفيدرالي الأمريكي</span></td>
+        <td class="date">27 – 28 يوليو 2027</td>
+        <td class="center dash">—</td>
+        <td class="center"></td>
+        <td class="notes">قرار فائدة — بدون توقعات اقتصادية (SEP).</td>
+      </tr>
+      <tr class="row-cbe">
+        <td class="num first-cell">15</td>
+        <td class="center"><span class="badge cbe">المركزي المصري</span></td>
+        <td class="date">29 يوليو 2027</td>
+        <td class="center dash">—</td>
+        <td class="center"></td>
+        <td class="dash">—</td>
+      </tr>
+      <tr class="row-ecb">
+        <td class="num first-cell">16</td>
+        <td class="center"><span class="badge ecb">المركزي الأوروبي</span></td>
+        <td class="date">8 – 9 سبتمبر 2027</td>
+        <td class="center">
+          <span class="exp-val est">~3.15%</span>
+          <span class="exp-sub">تقدير Q3 (إعادة التمويل الرئيسي)</span>
+          <a class="exp-src" href="https://tradingeconomics.com/euro-area/interest-rate" target="_blank" rel="noopener noreferrer">Trading Economics</a>
+        </td>
+        <td class="center"></td>
+        <td class="notes">يتضمن التوقعات الاقتصادية الفصلية (Staff Projections).</td>
+      </tr>
+      <tr class="row-fed">
+        <td class="num first-cell">17</td>
+        <td class="center"><span class="badge fed">الفيدرالي الأمريكي</span></td>
+        <td class="date">14 – 15 سبتمبر 2027</td>
+        <td class="center">
+          <span class="exp-val est">~4.75%</span>
+          <span class="exp-sub">تقدير Q3 (تثبيت)</span>
+          <a class="exp-src" href="https://tradingeconomics.com/united-states/interest-rate" target="_blank" rel="noopener noreferrer">Trading Economics</a>
+        </td>
+        <td class="center"></td>
+        <td class="notes">يتضمن توقعات الفائدة والنمو (SEP).</td>
+      </tr>
+      <tr class="row-cbe">
+        <td class="num first-cell">18</td>
+        <td class="center"><span class="badge cbe">المركزي المصري</span></td>
+        <td class="date">23 سبتمبر 2027</td>
+        <td class="center">
+          <span class="exp-val est">~18.50%</span>
+          <span class="exp-sub">تقدير Q3 (إيداع)</span>
+          <a class="exp-src" href="https://tradingeconomics.com/egypt/interest-rate" target="_blank" rel="noopener noreferrer">Trading Economics</a>
+        </td>
+        <td class="center"></td>
+        <td class="dash">—</td>
+      </tr>
+      <tr class="row-fed">
+        <td class="num first-cell">19</td>
+        <td class="center"><span class="badge fed">الفيدرالي الأمريكي</span></td>
+        <td class="date">26 – 27 أكتوبر 2027</td>
+        <td class="center dash">—</td>
+        <td class="center dash">—</td>
+        <td class="notes">اجتماع استراتيجي بدون قرار فائدة وبدون SEP.</td>
+      </tr>
+      <tr class="row-ecb">
+        <td class="num first-cell">20</td>
+        <td class="center"><span class="badge ecb">المركزي الأوروبي</span></td>
+        <td class="date">27 – 28 أكتوبر 2027</td>
+        <td class="center dash">—</td>
+        <td class="center"></td>
+        <td class="notes">قرار فائدة ومؤتمر صحفي (بدون توقعات اقتصادية فصلية).</td>
+      </tr>
+      <tr class="row-fed">
+        <td class="num first-cell">21</td>
+        <td class="center"><span class="badge fed">الفيدرالي الأمريكي</span></td>
+        <td class="date">16 – 17 نوفمبر 2027</td>
+        <td class="center">
+          <span class="exp-val">4.6%</span>
+          <span class="exp-sub">متوسط Dot Plot لنهاية 2027</span>
+          <a class="exp-src" href="https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20261209.pdf" target="_blank" rel="noopener noreferrer">Fed SEP (PDF)</a>
+        </td>
+        <td class="center"></td>
+        <td class="notes">قرار فائدة (آخر اجتماع في 2027) — يتضمن SEP.</td>
+      </tr>
+      <tr class="row-cbe">
+        <td class="num first-cell">22</td>
+        <td class="center"><span class="badge cbe">المركزي المصري</span></td>
+        <td class="date">18 نوفمبر 2027</td>
+        <td class="center dash">—</td>
+        <td class="center"></td>
+        <td class="dash">—</td>
+      </tr>
+      <tr class="row-ecb">
+        <td class="num first-cell">23</td>
+        <td class="center"><span class="badge ecb">المركزي الأوروبي</span></td>
+        <td class="date">15 – 16 ديسمبر 2027</td>
+        <td class="center dash">—</td>
+        <td class="center"></td>
+        <td class="notes">آخر اجتماع في 2027 — يتضمن التوقعات الاقتصادية (Staff Projections).</td>
+      </tr>
+      <tr class="row-cbe">
+        <td class="num first-cell">24</td>
+        <td class="center"><span class="badge cbe">المركزي المصري</span></td>
+        <td class="date">23 ديسمبر 2027</td>
+        <td class="center">
+          <span class="exp-val est">~15.00%</span>
+          <span class="exp-sub">تقدير نهاية 2027 (BMI)</span>
+          <a class="exp-src" href="https://www.fitchsolutions.com" target="_blank" rel="noopener noreferrer">Fitch Solutions</a>
+        </td>
+        <td class="center"></td>
+        <td class="dash">—</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="footnotes">
+    <div class="footnote cbe">
+      <strong>تقديرات عام 2027 — المركزي المصري:</strong> نماذج <a href="https://tradingeconomics.com/egypt/interest-rate" target="_blank" rel="noopener noreferrer">Trading Economics</a> تشير لمتوسط يقارب <strong>18.00%</strong> خلال 2027 (مقابل 20.00% للإيداع بنهاية 2026)، بينما تتوقع BMI التابعة لـ <a href="https://www.fitchsolutions.com" target="_blank" rel="noopener noreferrer">Fitch Solutions</a> خفضاً إجمالياً بنحو <strong>500 نقطة أساس</strong> على مدار العام حال استقرار الأوضاع.
+    </div>
+    <div class="footnote fed">
+      <strong>تقديرات عام 2027 — الفيدرالي الأمريكي:</strong> متوسط توقعات الأعضاء (Dot Plot) في <a href="https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20261209.pdf" target="_blank" rel="noopener noreferrer">Fed SEP (PDF)</a> يشير إلى <strong>4.6%</strong> بنهاية 2027 (نطاق ضمني <strong>4.50%–4.75%</strong>)، ثم هبوط إلى 4.1% في 2028 و3.6% في 2029 (المحايد 3.4%). <strong>ملاحظة:</strong> التواريخ مبدئية، وأول اجتماع في 2028 هو <strong>25 – 26 يناير 2028</strong>.
+    </div>
+    <div class="footnote ecb">
+      <strong>تقديرات عام 2027 — المركزي الأوروبي:</strong> أنهى 2026 برفع +25 ن.أ (ديسمبر 2026) ليصل سعر الإيداع إلى <strong>2.75%</strong> وإعادة التمويل الرئيسي إلى <strong>2.90%</strong>. تُشير نماذج <a href="https://tradingeconomics.com/euro-area/interest-rate" target="_blank" rel="noopener noreferrer">Trading Economics</a> إلى اتجاه السعر الرئيسي نحو <strong>~3.15%</strong> (والإيداع نحو <strong>~3.00%</strong>) خلال الأرباع الثلاثة الأولى من 2027 مع نهج يعتمد على البيانات اجتماعاً باجتماع.
+    </div>
+  </div>
+
+  <script>
+    let currentLang = "ar";
+    let currentBank = "all";
+    let currentSort = "date";
+    const BANK_ORDER = { cbe: 1, fed: 2, ecb: 3 };
+
+    const I18N = {
+      ar: {
+        title: "جدول اجتماعات لجان السياسة النقدية",
+        filterLabel: "عرض حسب البنك:",
+        toggleBtn: "EN | English",
+        officialSources: "المصادر الرسمية:",
+        filters: { all: "الكل (24)", cbe: "المركزي المصري (8)", fed: "الفيدرالي الأمريكي (8)", ecb: "المركزي الأوروبي (8)" },
+        legend: { cbe: "المركزي المصري (8)", fed: "الفيدرالي الأمريكي (8)", ecb: "المركزي الأوروبي (8)" },
+        headers: ["#", "الجهة", "التاريخ", "المتوقع", "الفعلي", "الملاحظات"],
+        badges: { cbe: "المركزي المصري", fed: "الفيدرالي الأمريكي", ecb: "المركزي الأوروبي" },
+        subtitles: {
+          all: "اجتماعات 2027 مرتّبة زمنياً: البنك المركزي المصري، الفيدرالي الأمريكي، والبنك المركزي الأوروبي (24 اجتماعاً)",
+          cbe: "اجتماعات لجنة السياسة النقدية — البنك المركزي المصري لعام 2027 (8 اجتماعات)",
+          fed: "اجتماعات اللجنة الفيدرالية للسوق المفتوحة — الفيدرالي الأمريكي لعام 2027 (8 اجتماعات)",
+          ecb: "اجتماعات مجلس المحافظين — البنك المركزي الأوروبي لعام 2027 (8 اجتماعات)"
+        },
+        footnotes: {
+          cbe: '<strong>تقديرات عام 2027 — المركزي المصري:</strong> نماذج <a href="https://tradingeconomics.com/egypt/interest-rate" target="_blank" rel="noopener noreferrer">Trading Economics</a> تشير لمتوسط يقارب <strong>18.00%</strong> خلال 2027 (مقابل 20.00% للإيداع بنهاية 2026)، بينما تتوقع BMI التابعة لـ <a href="https://www.fitchsolutions.com" target="_blank" rel="noopener noreferrer">Fitch Solutions</a> خفضاً إجمالياً بنحو <strong>500 نقطة أساس</strong> على مدار العام حال استقرار الأوضاع.',
+          fed: '<strong>تقديرات عام 2027 — الفيدرالي الأمريكي:</strong> متوسط توقعات الأعضاء (Dot Plot) في <a href="https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20261209.pdf" target="_blank" rel="noopener noreferrer">Fed SEP (PDF)</a> يشير إلى <strong>4.6%</strong> بنهاية 2027 (نطاق ضمني <strong>4.50%–4.75%</strong>)، ثم هبوط إلى 4.1% في 2028 و3.6% في 2029 (المحايد 3.4%). <strong>ملاحظة:</strong> التواريخ مبدئية، وأول اجتماع في 2028 هو <strong>25 – 26 يناير 2028</strong>.',
+          ecb: '<strong>تقديرات عام 2027 — المركزي الأوروبي:</strong> أنهى 2026 برفع +25 ن.أ (ديسمبر 2026) ليصل سعر الإيداع إلى <strong>2.75%</strong> وإعادة التمويل الرئيسي إلى <strong>2.90%</strong>. تُشير نماذج <a href="https://tradingeconomics.com/euro-area/interest-rate" target="_blank" rel="noopener noreferrer">Trading Economics</a> إلى اتجاه السعر الرئيسي نحو <strong>~3.15%</strong> (والإيداع نحو <strong>~3.00%</strong>) خلال الأرباع الثلاثة الأولى من 2027 مع نهج يعتمد على البيانات اجتماعاً باجتماع.'
+        },
+        rows: [
+          { date: "26 – 27 يناير 2027", expSub: "+25 نقطة أساس (~85%)", note: 'قرار فائدة (أول اجتماع في العام — بدون توقعات اقتصادية <bdi>[SEP]</bdi>).' },
+          { date: "28 يناير 2027", expSub: "تثبيت متوقع (الإيداع)", note: "حال إعلان 28 يناير عطلة رسمية (عيد الشرطة/25 يناير) يُعقد الأربعاء 27 يناير." },
+          { date: "3 – 4 فبراير 2027", expSub: "", note: "قرار فائدة ومؤتمر صحفي (بدون توقعات اقتصادية فصلية)." },
+          { date: "16 – 17 مارس 2027", expSub: "تقدير Q1 (سقف النطاق)", note: "يتضمن توقعات الفائدة والنمو (SEP)." },
+          { date: "17 – 18 مارس 2027", expSub: "تقدير Q1 (إعادة التمويل الرئيسي)", note: "يتضمن التوقعات الاقتصادية الفصلية (Staff Projections)." },
+          { date: "25 مارس 2027", expSub: "تقدير Q1 (إيداع)", note: "—" },
+          { date: "22 أبريل 2027", expSub: "", note: "—" },
+          { date: "27 – 28 أبريل 2027", expSub: "", note: "قرار فائدة — بدون توقعات اقتصادية (SEP)." },
+          { date: "28 – 29 أبريل 2027", expSub: "", note: "قرار فائدة ومؤتمر صحفي (بدون توقعات اقتصادية فصلية)." },
+          { date: "3 يونيو 2027", expSub: "تقدير Q2 (إيداع)", note: "—" },
+          { date: "8 – 9 يونيو 2027", expSub: "تقدير Q2 (سقف النطاق)", note: "يتضمن توقعات الفائدة والنمو (SEP)." },
+          { date: "9 – 10 يونيو 2027", expSub: "تقدير Q2 (إعادة التمويل الرئيسي)", note: "يتضمن التوقعات الاقتصادية الفصلية (Staff Projections)." },
+          { date: "21 – 22 يوليو 2027", expSub: "", note: "قرار فائدة ومؤتمر صحفي (بدون توقعات اقتصادية فصلية)." },
+          { date: "27 – 28 يوليو 2027", expSub: "", note: "قرار فائدة — بدون توقعات اقتصادية (SEP)." },
+          { date: "29 يوليو 2027", expSub: "", note: "—" },
+          { date: "8 – 9 سبتمبر 2027", expSub: "تقدير Q3 (إعادة التمويل الرئيسي)", note: "يتضمن التوقعات الاقتصادية الفصلية (Staff Projections)." },
+          { date: "14 – 15 سبتمبر 2027", expSub: "تقدير Q3 (تثبيت)", note: "يتضمن توقعات الفائدة والنمو (SEP)." },
+          { date: "23 سبتمبر 2027", expSub: "تقدير Q3 (إيداع)", note: "—" },
+          { date: "26 – 27 أكتوبر 2027", expSub: "", note: "اجتماع استراتيجي بدون قرار فائدة وبدون SEP." },
+          { date: "27 – 28 أكتوبر 2027", expSub: "", note: "قرار فائدة ومؤتمر صحفي (بدون توقعات اقتصادية فصلية)." },
+          { date: "16 – 17 نوفمبر 2027", expSub: "متوسط Dot Plot لنهاية 2027", note: "قرار فائدة (آخر اجتماع في 2027) — يتضمن SEP." },
+          { date: "18 نوفمبر 2027", expSub: "", note: "—" },
+          { date: "15 – 16 ديسمبر 2027", expSub: "", note: "آخر اجتماع في 2027 — يتضمن التوقعات الاقتصادية (Staff Projections)." },
+          { date: "23 ديسمبر 2027", expSub: "تقدير نهاية 2027 (BMI)", note: "—" }
+        ]
+      },
+      en: {
+        title: "Monetary Policy Committees Schedule",
+        filterLabel: "Filter by bank:",
+        toggleBtn: "AR | عربي",
+        officialSources: "Official sources:",
+        filters: { all: "All (24)", cbe: "CBE (8)", fed: "Fed / FOMC (8)", ecb: "ECB (8)" },
+        legend: { cbe: "Central Bank of Egypt (8)", fed: "U.S. Federal Reserve (8)", ecb: "European Central Bank (8)" },
+        headers: ["#", "Central Bank", "Date", "Expected", "Actual", "Notes"],
+        badges: { cbe: "CBE Egypt", fed: "U.S. Fed", ecb: "ECB Eurozone" },
+        subtitles: {
+          all: "2027 meetings in chronological order: Central Bank of Egypt, U.S. Federal Reserve & European Central Bank (24 meetings)",
+          cbe: "Monetary Policy Committee — Central Bank of Egypt 2027 Schedule (8 meetings)",
+          fed: "Federal Open Market Committee — U.S. Federal Reserve 2027 Schedule (8 meetings)",
+          ecb: "Governing Council — European Central Bank 2027 Schedule (8 meetings)"
+        },
+        footnotes: {
+          cbe: '<strong>2027 Outlook — Central Bank of Egypt:</strong> <a href="https://tradingeconomics.com/egypt/interest-rate" target="_blank" rel="noopener noreferrer">Trading Economics</a> models point to an average of ~<strong>18.00%</strong> in 2027 (vs. 20.00% deposit at year-end 2026), while BMI (<a href="https://www.fitchsolutions.com" target="_blank" rel="noopener noreferrer">Fitch Solutions</a>) forecasts <strong>500 bps</strong> of cumulative cuts during 2027 assuming stable conditions.',
+          fed: '<strong>2027 Outlook — U.S. Federal Reserve:</strong> The median Dot Plot in <a href="https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20261209.pdf" target="_blank" rel="noopener noreferrer">Fed SEP (PDF)</a> projects <strong>4.6%</strong> by year-end 2027 (implied range <strong>4.50%–4.75%</strong>), easing to 4.1% in 2028 and 3.6% in 2029 (longer-run: 3.4%). <strong>Note:</strong> Dates are tentative; first 2028 meeting: <strong>Jan 25–26, 2028</strong>.',
+          ecb: '<strong>2027 Outlook — European Central Bank:</strong> Ended 2026 with a +25 bps hike (Dec 2026), bringing Deposit Facility to <strong>2.75%</strong> and Main Refinancing to <strong>2.90%</strong>. <a href="https://tradingeconomics.com/euro-area/interest-rate" target="_blank" rel="noopener noreferrer">Trading Economics</a> models see the main rate edging toward <strong>~3.15%</strong> (deposit ~<strong>3.00%</strong>) through Q1–Q3 2027 under a data-dependent, meeting-by-meeting approach.'
+        },
+        rows: [
+          { date: "Jan 26 – 27, 2027", expSub: "+25 bps (~85% priced)", note: "Rate decision (first meeting of the year; no SEP)." },
+          { date: "Jan 28, 2027", expSub: "Hold expected (deposit)", note: "If Jan 28 is a public holiday (Police Day / Jan 25 Rev.), moves to Wed Jan 27." },
+          { date: "Feb 3 – 4, 2027", expSub: "", note: "Rate decision & press conference (no quarterly staff projections)." },
+          { date: "Mar 16 – 17, 2027", expSub: "Q1 est. (upper bound)", note: "Includes rate & growth projections (SEP)." },
+          { date: "Mar 17 – 18, 2027", expSub: "Q1 est. (main refinancing)", note: "Includes quarterly Eurosystem Staff Projections." },
+          { date: "Mar 25, 2027", expSub: "Q1 est. (deposit)", note: "—" },
+          { date: "Apr 22, 2027", expSub: "", note: "—" },
+          { date: "Apr 27 – 28, 2027", expSub: "", note: "Rate decision (no SEP)." },
+          { date: "Apr 28 – 29, 2027", expSub: "", note: "Rate decision & press conference (no quarterly staff projections)." },
+          { date: "Jun 3, 2027", expSub: "Q2 est. (deposit)", note: "—" },
+          { date: "Jun 8 – 9, 2027", expSub: "Q2 est. (upper bound)", note: "Includes rate & growth projections (SEP)." },
+          { date: "Jun 9 – 10, 2027", expSub: "Q2 est. (main refinancing)", note: "Includes quarterly Eurosystem Staff Projections." },
+          { date: "Jul 21 – 22, 2027", expSub: "", note: "Rate decision & press conference (no quarterly staff projections)." },
+          { date: "Jul 27 – 28, 2027", expSub: "", note: "Rate decision (no SEP)." },
+          { date: "Jul 29, 2027", expSub: "", note: "—" },
+          { date: "Sep 8 – 9, 2027", expSub: "Q3 est. (main refinancing)", note: "Includes quarterly Eurosystem Staff Projections." },
+          { date: "Sep 14 – 15, 2027", expSub: "Q3 est. (hold)", note: "Includes rate & growth projections (SEP)." },
+          { date: "Sep 23, 2027", expSub: "Q3 est. (deposit)", note: "—" },
+          { date: "Oct 26 – 27, 2027", expSub: "", note: "Strategic meeting (no rate decision and no SEP)." },
+          { date: "Oct 27 – 28, 2027", expSub: "", note: "Rate decision & press conference (no quarterly staff projections)." },
+          { date: "Nov 16 – 17, 2027", expSub: "Year-end Dot Plot median", note: "Rate decision (final meeting of 2027; includes SEP)." },
+          { date: "Nov 18, 2027", expSub: "", note: "—" },
+          { date: "Dec 15 – 16, 2027", expSub: "", note: "Final meeting of 2027 — includes Eurosystem Staff Projections." },
+          { date: "Dec 23, 2027", expSub: "YE 2027 est. (BMI)", note: "—" }
+        ]
+      }
+    };
+
+    function applyLanguage(lang) {
+      currentLang = lang;
+      const t = I18N[lang];
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      document.title = t.title + " — 2027";
+      document.querySelector(".banner h1").textContent = t.title;
+      document.getElementById("filter-label").textContent = t.filterLabel;
+      document.getElementById("lang-toggle").textContent = t.toggleBtn;
+      document.querySelector(".legend-links strong").textContent = t.officialSources;
+
+      document.querySelectorAll(".filter-btn").forEach(btn => {
+        btn.textContent = t.filters[btn.dataset.bank];
+      });
+      const legendItems = document.querySelectorAll(".legend-item");
+      ["cbe", "fed", "ecb"].forEach((b, idx) => {
+        const sw = legendItems[idx].querySelector(".swatch").outerHTML;
+        legendItems[idx].innerHTML = sw + t.legend[b];
+      });
+      document.querySelectorAll("thead th").forEach((th, idx) => {
+        th.textContent = t.headers[idx];
+      });
+      document.querySelectorAll("tbody tr").forEach((tr) => {
+        const idx = Number(tr.dataset.idx);
+        const bank = tr.dataset.bank;
+        tr.querySelector(".badge").textContent = t.badges[bank];
+        const rowData = t.rows[idx];
+        tr.querySelector("td.date").textContent = rowData.date;
+        const subEl = tr.querySelector(".exp-sub");
+        if (subEl && rowData.expSub) subEl.textContent = rowData.expSub;
+        const noteCell = tr.cells[5];
+        noteCell.innerHTML = rowData.note;
+        noteCell.className = rowData.note === "—" ? "dash" : "notes";
+      });
+      ["cbe", "fed", "ecb"].forEach(b => {
+        document.querySelector(".footnote." + b).innerHTML = t.footnotes[b];
+      });
+      updateSortButtonLabel();
+      filterBank(currentBank);
+    }
+
+    function updateSortButtonLabel() {
+      const btn = document.getElementById("sort-toggle");
+      if (currentLang === "ar") {
+        btn.textContent = currentSort === "date" ? "↕ الترتيب: التاريخ" : "↕ الترتيب: الجهة";
+      } else {
+        btn.textContent = currentSort === "date" ? "↕ Sort: Date" : "↕ Sort: Bank";
+      }
+    }
+
+    function toggleSort() {
+      currentSort = currentSort === "date" ? "bank" : "date";
+      const tbody = document.querySelector("tbody");
+      const rows = Array.from(tbody.querySelectorAll("tr"));
+      rows.sort((a, b) => {
+        if (currentSort === "bank") {
+          const diff = BANK_ORDER[a.dataset.bank] - BANK_ORDER[b.dataset.bank];
+          if (diff !== 0) return diff;
+        }
+        return a.dataset.iso.localeCompare(b.dataset.iso);
+      });
+      rows.forEach(r => tbody.appendChild(r));
+      updateSortButtonLabel();
+      filterBank(currentBank);
+    }
+
+    function toggleLang() {
+      applyLanguage(currentLang === "ar" ? "en" : "ar");
+    }
+
+    function filterBank(bank) {
+      currentBank = bank;
+      document.querySelectorAll(".filter-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.bank === bank);
+      });
+      document.getElementById("banner-sub").textContent = I18N[currentLang].subtitles[bank] || I18N[currentLang].subtitles.all;
+      let count = 0;
+      document.querySelectorAll("tbody tr").forEach(tr => {
+        const show = bank === "all" || tr.classList.contains("row-" + bank);
+        tr.style.display = show ? "" : "none";
+        if (show) {
+          count += 1;
+          tr.querySelector("td.num").textContent = count;
+        }
+      });
+      ["cbe", "fed", "ecb"].forEach(b => {
+        const fn = document.querySelector(".footnote." + b);
+        if (fn) fn.style.display = (bank === "all" || bank === b) ? "" : "none";
+      });
+    }
+
+    const ROW_DATES_ISO = [
+      "2027-01-27","2027-01-28","2027-02-04","2027-03-17","2027-03-18","2027-03-25",
+      "2027-04-22","2027-04-28","2027-04-29","2027-06-03","2027-06-09","2027-06-10",
+      "2027-07-22","2027-07-28","2027-07-29","2027-09-09","2027-09-15","2027-09-23",
+      "2027-10-27","2027-10-28","2027-11-17","2027-11-18","2027-12-16","2027-12-23"
+    ];
+
+    document.querySelectorAll("tbody tr").forEach((tr, idx) => {
+      tr.dataset.idx = idx;
+      tr.dataset.iso = ROW_DATES_ISO[idx];
+      tr.dataset.bank = tr.classList.contains("row-cbe") ? "cbe" : (tr.classList.contains("row-fed") ? "fed" : "ecb");
+    });
+
+    function toExcelSerial(iso) {
+      const [y, m, d] = iso.split("-").map(Number);
+      return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(1899, 11, 30)) / 86400000);
+    }
+
+    function downloadBlob(content, mime, filename) {
+      const blob = new Blob([content], { type: mime });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(a.href);
+    }
+
+    function buildStaticSnapshotHTML() {
+      const clone = document.documentElement.cloneNode(true);
+      const fb = clone.querySelector(".filter-bar");
+      if (fb) fb.remove();
+      const lb = clone.querySelector(".live-bar");
+      if (lb) lb.remove();
+      clone.querySelectorAll("script").forEach(s => s.remove());
+      clone.querySelectorAll("tbody tr").forEach(tr => {
+        if (tr.style.display === "none") tr.remove();
+      });
+      clone.querySelectorAll(".footnote").forEach(fn => {
+        if (fn.style.display === "none") fn.remove();
+      });
+      return "<!DOCTYPE html>\n" + clone.outerHTML;
+    }
+
+    function exportSnapshotHTML() {
+      const fn = `monetary_policy_2027_${currentBank}_${currentLang}.html`;
+      downloadBlob(buildStaticSnapshotHTML(), "text/html;charset=utf-8", fn);
+    }
+
+    function exportCombinedWord() {
+      const snap = buildStaticSnapshotHTML()
+        .replace(
+          `<html lang="${currentLang}"`,
+          `<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40" lang="${currentLang}"`
+        )
+        .replace(
+          "</style>",
+          "  @page WordSection1 { size: 595.3pt 841.9pt; margin: 22pt 22pt 22pt 22pt; }\n  div.WordSection1 { page: WordSection1; }\n</style>"
+        )
+        .replace("<body>", '<body><div class="WordSection1">')
+        .replace("</body>", "</div></body>");
+      const fn = `monetary_policy_2027_${currentBank}_${currentLang}.doc`;
+      downloadBlob("\uFEFF" + snap, "application/msword;charset=utf-8", fn);
+    }
+
+    function exportCombinedExcel() {
+      const isAr = currentLang === "ar";
+      const dir = isAr ? "rtl" : "ltr";
+      const align = isAr ? "right" : "left";
+      const t = I18N[currentLang];
+      const colors = {
+        cbe: { bg: "#FBF4EE", fg: "#5C3418", badge: "#7C4A26", bd: "#EAD7C8" },
+        fed: { bg: "#EFF7F2", fg: "#145032", badge: "#1E6B45", bd: "#CBE3D5" },
+        ecb: { bg: "#FAF0F1", fg: "#6B1420", badge: "#8B1E2D", bd: "#E8C9CE" }
+      };
+      const headerRow = `<tr>${t.headers.map((h, i) =>
+        `<th style="background:#1B365D;color:#FFFFFF;border:1px solid #1B365D;padding:7px;text-align:${(i===0||i===1||i===3||i===4)?'center':align};font-weight:bold;">${h}</th>`
+      ).join("")}</tr>`;
+      let visibleRows = "";
+      let count = 0;
+      document.querySelectorAll("tbody tr").forEach((tr) => {
+        if (tr.style.display === "none") return;
+        count += 1;
+        const bank = tr.dataset.bank;
+        const c = colors[bank];
+        const iso = tr.dataset.iso;
+        const serial = toExcelSerial(iso);
+        const dateLabel = tr.cells[2].textContent.trim();
+        const isTwoDay = bank !== "cbe";
+        const noteRaw = tr.cells[5].textContent.trim();
+        const noteText = isTwoDay ? `[${dateLabel}] ${noteRaw}` : noteRaw;
+        const expValEl = tr.cells[3].querySelector(".exp-val");
+        let expCell = "—";
+        if (expValEl) {
+          const valTxt = expValEl.textContent.trim();
+          const subEl = tr.cells[3].querySelector(".exp-sub");
+          const srcEl = tr.cells[3].querySelector(".exp-src");
+          expCell = `<span style="color:${c.fg};font-weight:bold;">${valTxt}</span>`
+            + (subEl ? `<br><span style="font-size:8.2pt;color:#475569;">${subEl.textContent.trim()}</span>` : "")
+            + (srcEl ? `<br><a href="${srcEl.href}" style="color:#1F5AA6;font-size:8.2pt;text-decoration:underline;">${srcEl.textContent.trim()}</a>` : "");
+        }
+        const actText = tr.cells[4].textContent.trim();
+        visibleRows += `<tr style="background:${c.bg};">
+          <td style="border:1px solid #D6DEE8;text-align:center;font-weight:bold;color:#1B365D;">${count}</td>
+          <td style="border:1px solid #D6DEE8;text-align:center;font-weight:bold;color:#FFFFFF;background:${c.badge};">${t.badges[bank]}</td>
+          <td x:num="${serial}" style="border:1px solid #D6DEE8;text-align:center;font-weight:bold;white-space:nowrap;mso-number-format:'dd\\-mmm\\-yyyy';">${iso}</td>
+          <td style="border:1px solid #D6DEE8;text-align:center;">${expCell}</td>
+          <td style="border:1px solid #D6DEE8;text-align:center;font-weight:bold;color:#1B365D;">${actText}</td>
+          <td style="border:1px solid #D6DEE8;text-align:${align};">${noteText}</td>
+        </tr>`;
+      });
+      const footRows = ["cbe", "fed", "ecb"]
+        .filter(b => currentBank === "all" || currentBank === b)
+        .map(b => `<tr><td colspan="6" style="background:${colors[b].bg};border:1px solid ${colors[b].bd};padding:7px;font-size:9pt;text-align:${align};">${t.footnotes[b]}</td></tr>`)
+        .join("");
+      const rtlXml = isAr ? "<x:DisplayRightToLeft/>" : "";
+      const sheetName = isAr ? "اجتماعات 2027" : "Meetings 2027";
+      const html = `\uFEFF<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns="http://www.w3.org/TR/REC-html40" dir="${dir}">
+<head><meta charset="UTF-8">
+<!--[if gte mso 9]><xml><x:ExcelWorkbook><x:ExcelWorksheets><x:ExcelWorksheet>
+<x:Name>${sheetName}</x:Name><x:WorksheetOptions>${rtlXml}<x:DisplayGridlines/></x:WorksheetOptions>
+</x:ExcelWorksheet></x:ExcelWorksheets></x:ExcelWorkbook></xml><![endif]-->
+<style>body,table,td,th{font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-size:10pt;}td{vertical-align:middle;padding:5px 7px;}</style>
+</head><body><table>
+<col width="40"><col width="135"><col width="120"><col width="185"><col width="95"><col width="390">
+<tr><td colspan="6" style="background:#1B365D;color:#FFFFFF;font-size:15pt;font-weight:bold;padding:11px;text-align:${align};">${t.title}</td></tr>
+<tr><td colspan="6" style="background:#1B365D;color:#DCE6F2;font-size:9.5pt;padding:0 11px 9px 11px;text-align:${align};">${t.subtitles[currentBank]}</td></tr>
+<tr><td colspan="6"></td></tr>
+${headerRow}${visibleRows}
+<tr><td colspan="6"></td></tr>
+${footRows}
+</table></body></html>`;
+      const fn = `monetary_policy_2027_${currentBank}_${currentLang}.xls`;
+      downloadBlob(html, "application/vnd.ms-excel;charset=utf-8", fn);
+    }
+
+    async function loadLiveRates(manual = false) {
+      const updatedEl = document.getElementById("live-updated");
+      try {
+        const res = await fetch("./data/latest_rates.json?t=" + Date.now(), { cache: "no-store" });
+        if (!res.ok) throw new Error("not found");
+        const data = await res.json();
+        const r = data.current_rates || {};
+        if (r.cbe && r.cbe.deposit) {
+          document.getElementById("live-cbe").textContent = `CBE: ${r.cbe.deposit}`;
+        }
+        if (r.fed && r.fed.target_range) {
+          document.getElementById("live-fed").textContent = `Fed: ${r.fed.target_range}`;
+        }
+        if (r.ecb && r.ecb.deposit_facility && r.ecb.main_refinancing) {
+          document.getElementById("live-ecb").textContent = `ECB: ${r.ecb.deposit_facility} / ${r.ecb.main_refinancing}`;
+        }
+        const ts = (data.last_updated_utc || "").slice(0, 16).replace("T", " ");
+        updatedEl.textContent = (currentLang === "ar" ? "آخر تحديث تلقائي: " : "Last auto-update: ") + (ts || "—") + " UTC";
+      } catch (e) {
+        if (manual) {
+          updatedEl.textContent = currentLang === "ar"
+            ? "وضع محلي — ارفع المجلد على GitHub Pages لتفعيل التحديث التلقائي"
+            : "Local mode — host on GitHub Pages to enable auto-updates";
+        }
+      }
+    }
+    loadLiveRates(false);
+  </script>
+
+</body>
+</html>
