@@ -3,7 +3,7 @@
   "source_note": "Baseline verified snapshot (Dec 31, 2026). Auto-updated weekly via GitHub Actions.",
   "current_rates": {
     "cbe": {
-      "deposit": "12.86%",
+      "deposit": "20.00%",
       "lending": "21.00%",
       "source": "Trading Economics",
       "url": "https://tradingeconomics.com/egypt/interest-rate",
