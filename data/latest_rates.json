@@ -1,9 +1,9 @@
 {
-  "last_updated_utc": "2026-12-31T13:38:44Z",
+  "last_updated_utc": "2027-01-01T01:58:23Z",
   "source_note": "Baseline verified snapshot (Dec 31, 2026). Auto-updated weekly via GitHub Actions.",
   "current_rates": {
     "cbe": {
-      "deposit": "20.00%",
+      "deposit": "12.86%",
       "lending": "21.00%",
       "source": "Trading Economics",
       "url": "https://tradingeconomics.com/egypt/interest-rate",
@@ -27,7 +27,7 @@
   },
   "checks": {
     "tradingeconomics_eg": "ok",
-    "tradingeconomics_us": "ok",
+    "tradingeconomics_us": "manual_check_required",
     "tradingeconomics_ea": "ok",
     "fred_fed": "fetch_failed",
     "ecb_api": "ok",
