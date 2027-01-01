@@ -75,6 +75,7 @@ def main() -> None:
 
     checks = data.setdefault("checks", {})
     rates = data.setdefault("current_rates", {"cbe": {}, "fed": {}, "ecb": {}})
+    before_rates = json.dumps(rates, sort_keys=True, ensure_ascii=False)
 
     # 1. U.S. Federal Reserve (FRED official open CSV)
     try:
@@ -129,10 +130,15 @@ def main() -> None:
     checks["cme_fedwatch"] = "manual_check_required"
     checks["fitch_bmi"] = "manual_check_required"
 
+    after_rates = json.dumps(rates, sort_keys=True, ensure_ascii=False)
+    if after_rates == before_rates:
+        print("No actual rate change detected; skipping file write to avoid empty commits.")
+        return
+
     data["last_updated_utc"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
     DATA_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Updated {DATA_PATH} at {data['last_updated_utc']}")
+    print(f"Rate changed! Updated {DATA_PATH} at {data['last_updated_utc']}")
 
 
 if __name__ == "__main__":
