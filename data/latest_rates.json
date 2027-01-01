@@ -1,12 +1,12 @@
 {
-  "last_updated_utc": "2027-01-01T01:58:23Z",
+  "last_updated_utc": "2027-01-01T02:07:54Z",
   "source_note": "Baseline verified snapshot (Dec 31, 2026). Auto-updated weekly via GitHub Actions.",
   "current_rates": {
     "cbe": {
-      "deposit": "12.86%",
-      "lending": "21.00%",
-      "source": "Trading Economics",
-      "url": "https://tradingeconomics.com/egypt/interest-rate",
+      "deposit": "20.00%",
+      "lending": "20.00%",
+      "source": "CBE Official",
+      "url": "https://www.cbe.org.eg/en/economic-research/statistics/overnight-deposit-and-lending-rate",
       "status": "auto_updated"
     },
     "fed": {
@@ -32,6 +32,7 @@
     "fred_fed": "fetch_failed",
     "ecb_api": "ok",
     "cme_fedwatch": "manual_check_required",
-    "fitch_bmi": "manual_check_required"
+    "fitch_bmi": "manual_check_required",
+    "cbe_official": "ok"
   }
 }
