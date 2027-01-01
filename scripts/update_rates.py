@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+"""
+Automated fetcher for CBE, U.S. Fed (FOMC), and ECB rates.
+Uses Python standard library only (zero pip dependencies).
+Runs on GitHub Actions to refresh data/latest_rates.json.
+"""
+
 from __future__ import annotations
 
 import csv
@@ -43,17 +49,21 @@ def fetch_ecb_latest(key: str) -> str | None:
     return f"{float(obs):.2f}%"
 
 
-def fetch_te_rate(country_slug: str) -> str | None:
+def fetch_te_rate(country_slug: str, min_val: float = 0.0, max_val: float = 40.0) -> str | None:
+    """Strict check of Trading Economics page; returns None if ambiguous or out of range."""
     url = f"https://tradingeconomics.com/{country_slug}/interest-rate"
     html = fetch_text(url)
+    # Match only the explicit summary headline for the benchmark policy interest rate
     patterns = [
-        r'interest rate[^0-9]{0,40}(\d{1,2}\.\d{1,2})\s*(?:percent|%)',
-        r'"value"\s*:\s*(\d{1,2}\.\d{1,2})',
+        r'interest rate in ' + re.escape(country_slug.replace('-', ' ')) + r'[^0-9]{0,60}(\d{1,2}\.\d{1,2})\s*(?:percent|%)',
+        r'benchmark interest rate[^0-9]{0,40}(\d{1,2}\.\d{1,2})\s*(?:percent|%)',
     ]
     for pat in patterns:
         match = re.search(pat, html, flags=re.IGNORECASE)
         if match:
-            return f"{float(match.group(1)):.2f}%"
+            val = float(match.group(1))
+            if min_val <= val <= max_val:
+                return f"{val:.2f}%"
     return None
 
 
@@ -66,6 +76,7 @@ def main() -> None:
     checks = data.setdefault("checks", {})
     rates = data.setdefault("current_rates", {"cbe": {}, "fed": {}, "ecb": {}})
 
+    # 1. U.S. Federal Reserve (FRED official open CSV)
     try:
         upper = fetch_fred_latest("DFEDTARU")
         lower = fetch_fred_latest("DFEDTARL")
@@ -80,6 +91,7 @@ def main() -> None:
     except (urllib.error.URLError, ValueError, TimeoutError):
         checks["fred_fed"] = "fetch_failed"
 
+    # 2. European Central Bank (Official ECB Data Portal API)
     try:
         dep = fetch_ecb_latest("D.U2.EUR.4F.KR.DFR.LEV")
         mro = fetch_ecb_latest("D.U2.EUR.4F.KR.MRR_FR.LEV")
@@ -95,8 +107,9 @@ def main() -> None:
     except (urllib.error.URLError, ValueError, TimeoutError):
         checks["ecb_api"] = "fetch_failed"
 
+    # 3. Trading Economics (strict guard: never overwrite CBE with random unrelated numbers)
     try:
-        eg = fetch_te_rate("egypt")
+        eg = fetch_te_rate("egypt", min_val=10.0, max_val=35.0)
         if eg:
             rates["cbe"]["deposit"] = eg
             rates["cbe"]["status"] = "auto_updated"
